@@ -64,7 +64,7 @@ Não quero só aprender as ferramentas: gosto de entender o **"porquê"** por tr
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=JoaoVictor1819&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="170" alt="Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoVictor1819&layout=compact&theme=dark&hide_border=false&border_radius=5" height="170" alt="Linguagens mais usadas" />
+ 
 </div>
 
 ---
