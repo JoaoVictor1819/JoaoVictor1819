@@ -19,6 +19,7 @@ Não quero só aprender as ferramentas: gosto de entender o **"porquê"** por tr
 - 🍃 Aprofundando em **Spring Boot** (JPA, relacionamentos entre entidades, DTOs, Spring Security, Codigo Limpo e Arquitetura de Projeto)
 - 🔐 Estudando **Spring Security** 
 - 🐳 Dando os primeiros passos com **Docker**
+- 👨‍💻 Caminhando para AWS
 - 🇺🇸 Melhorando meu **inglês técnico** 
 
 ---
