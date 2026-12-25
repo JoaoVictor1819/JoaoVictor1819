@@ -5,7 +5,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de Engenharia de Software e estou construindo minha carreira como **desenvolvedor Back-End**. Além da faculdade, sigo uma trilha de estudos própria, com foco em **Java e no ecossistema Spring**.
+Sou estudante de Engenharia de Software e estou no meu terceiro semestre construindo minha carreira como **desenvolvedor Back-End**. Além da faculdade, sigo uma trilha de estudos própria, com foco em **Java e no ecossistema Spring Junto Com Mysql e Docker**.
 
 Não quero só aprender as ferramentas: gosto de entender o **"porquê"** por trás delas. É por isso que costumo documentar o que construo e praticar lógica de programação nas horas livres.
 
@@ -33,7 +33,7 @@ Não quero só aprender as ferramentas: gosto de entender o **"porquê"** por tr
 
 
 
----
+
 
 ## 🛠 Stack e ferramentas
 
